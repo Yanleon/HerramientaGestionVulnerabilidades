@@ -1,5 +1,5 @@
 requests==2.32.4
-jsonschema==4.23.0
+jsonschema==4.26.0
 redis==5.0.8
 paramiko==3.5.0
 pywinrm==0.4.3
