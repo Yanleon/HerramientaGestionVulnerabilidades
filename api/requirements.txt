@@ -11,5 +11,5 @@ passlib[bcrypt]==1.7.4
 PyJWT[crypto]==2.9.0
 redis==5.0.8
 reportlab==4.2.5
-openai==1.79.0
+openai==3.3.1
 anthropic==0.54.0
