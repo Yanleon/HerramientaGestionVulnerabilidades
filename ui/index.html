@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Plataforma de gestión de vulnerabilidades para equipos de ciberseguridad." />
+    <title>CYWEX Gestion de Vulnerabilidades</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      (function () {
+        var saved = localStorage.getItem("vulninventory-theme");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
